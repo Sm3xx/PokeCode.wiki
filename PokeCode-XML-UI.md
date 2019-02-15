@@ -1,5 +1,4 @@
 ## Short example list of all available types
-
 ```xml
 <PokeCodeUI>
   <Label text="Example label"/>
@@ -11,3 +10,10 @@
   <Button text="Primary" type="Primary"/>
 </PokeCodeUI>
 ```
+
+You can implement it in your PokeCode project using 
+```
+  UI LOAD <XML_FILE_NAME>
+```
+
+this only works in electron desktop version of interpreter, not in online editor!
